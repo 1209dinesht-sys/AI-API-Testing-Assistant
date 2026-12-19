@@ -1,0 +1,9 @@
+# Core runtime dependencies (Python 3.10+)
+fastapi>=0.115,<1.0
+uvicorn>=0.30,<1.0
+pydantic>=2.7,<3.0
+python-dotenv>=1.0,<2.0
+httpx>=0.27,<1.0
+
+# MySQL support is optional - install requirements-mysql.txt instead when you
+# want to keep using the original MySQL database.
